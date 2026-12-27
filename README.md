@@ -2,6 +2,7 @@
 
 **Decoupling Computation and Memory at 22K Parameters**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25693022.svg)](https://doi.org/10.5281/zenodo.25693022)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/danasur579-spec/genesis-v3-micro-lm/blob/main/notebooks/genesis_v31_hardcore_total_memory.ipynb)
 [![Paper](https://img.shields.io/badge/Paper-PDF-111111?style=flat)](paper/genesis_v3_micro_lm_research_paper.pdf)
 [![License: MIT](https://img.shields.io/badge/License-MIT-555555?style=flat)](LICENSE)
@@ -76,8 +77,10 @@ jupyter notebook notebooks/genesis_v31_hardcore_total_memory.ipynb
   title        = {Decoupling Computation and Memory at 22K Parameters: An Empirical Study of Looped Dual-Hemisphere Linear Recurrence (GenesisBlock v3/v3.1) with External Engram Memory},
   year         = {2026},
   month        = dec,
-  version      = {1.0.0},
-  url          = {https://github.com/danasur579-spec/genesis-v3-micro-lm}
+  publisher    = {Zenodo},
+  version      = {1.0.1},
+  doi          = {10.5281/zenodo.25693022},
+  url          = {https://doi.org/10.5281/zenodo.25693022}
 }
 ```
 

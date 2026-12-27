@@ -2,7 +2,8 @@ cff-version: 1.2.0
 type: software
 message: "If you use this technical report or code, please cite it using the metadata from this file."
 title: "Decoupling Computation and Memory at 22K Parameters: An Empirical Study of Looped Dual-Hemisphere Linear Recurrence (GenesisBlock v3/v3.1) with External Engram Memory"
-version: "1.0.0"
+version: "1.0.1"
+doi: "10.5281/zenodo.25693022"
 date-released: "2026-12-27"
 authors:
   - family-names: "Sur"
