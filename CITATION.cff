@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+type: software
+message: "If you use this technical report or code, please cite it using the metadata from this file."
+title: "Decoupling Computation and Memory at 22K Parameters: An Empirical Study of Looped Dual-Hemisphere Linear Recurrence (GenesisBlock v3/v3.1) with External Engram Memory"
+version: "1.0.0"
+date-released: "2026-12-27"
+authors:
+  - family-names: "Sur"
+    given-names: "Daniil"
+repository-code: "https://github.com/danasur579-spec/genesis-v3-micro-lm"
+license: MIT
+abstract: >-
+  Research technical report and reproducible experimental benchmark suite
+  investigating extreme computation-memory decoupling at 21.4K-22.5K neural
+  parameters. Formalizes and evaluates GenesisBlock v3/v3.1, a byte-level
+  (V = 256) O(1)-inference looped dual-hemisphere linear-recurrent architecture
+  combining a Stateful Gated Delta Rule with unit-L2 keys and Householder
+  reflections, a Stateful Signed minGRU via Hillis-Steele parallel prefix scan,
+  4-byte causal depthwise convolutions, Value Residual Learning, and an
+  Anti-Collapse Horizon Floor, paired with Total Memory v8, an entropy-gated
+  vectorized hierarchical Engram index (7.13M contexts, 3-12 bytes) and 4 KB
+  episodic Online RAM.
+keywords:
+  - language models
+  - micro-lm
+  - byte-level modeling
+  - linear recurrence
+  - gated delta rule
+  - mingru
+  - external memory
+  - engram
+  - state tracking
+  - pytorch
