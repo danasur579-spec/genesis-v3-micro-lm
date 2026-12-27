@@ -36,6 +36,10 @@ An empirical study of architectural separation between a compact neural processo
 | **State Tracking** | Byte Parity XOR `L=16 / 32` OOD (↑) | `100.0% / 100.0%` | **`99.9% / 99.5%`** | vs. `59.4–70.5%` positive-only |
 | | Byte MQAR `6 pairs + noise` (↑) | `66.1%` | **`95.6%`** | Random baseline `10.0%` |
 
+![Comprehensive Benchmark Progression (Run 1 vs. Run 2)](assets/figure4_benchmark_progression.png)
+
+![Emergent Mechanistic Specialization in GenesisBlock v3.1](assets/figure5_mechanistic_specialization.png)
+
 ---
 
 ## Repository Structure
@@ -45,6 +49,7 @@ An empirical study of architectural separation between a compact neural processo
 │   └── genesis_v3_micro_lm_research_paper.pdf     # 11-page technical report
 ├── notebooks/
 │   └── genesis_v31_hardcore_total_memory.ipynb    # Full Run 2 training & benchmark suite
+├── assets/                                        # High-resolution English figures (Figs. 2–5)
 ├── CITATION.cff                                   # Citation & Zenodo metadata
 ├── requirements.txt                               # Minimal Python dependencies
 └── LICENSE                                        # MIT License
